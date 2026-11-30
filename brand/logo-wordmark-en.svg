@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" fill="none" role="img" aria-label="Nabd Clinic">
+  <path d="M11 40V8M37 40V8M11 8l8 16h8l10 16" stroke="#0F766E" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="58" y="27" font-family="Inter, system-ui, sans-serif" font-size="21" font-weight="600" fill="#0B1215" letter-spacing="-0.3">Nabd</text>
+  <text x="58" y="40" font-family="Inter, system-ui, sans-serif" font-size="8.4" font-weight="500" fill="#5A6B72" letter-spacing="2.4">CLINIC</text>
+</svg>
