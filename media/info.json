@@ -1,0 +1,24 @@
+{
+  "title_en": "Nabd Clinic",
+  "title_ar": "عيادة نبض",
+  "summary_en": "Clinic management system: patients, appointments, billing, services and team, with role-based access, running entirely in the browser.",
+  "summary_ar": "نظام إدارة عيادة: مرضى ومواعيد وفواتير وخدمات وفريق، بصلاحيات لكل دور، وبيشتغل بالكامل في المتصفح.",
+  "technologies": [
+    "React 18",
+    "TypeScript",
+    "Vite 5",
+    "Tailwind CSS 3",
+    "Radix UI",
+    "React Router 6",
+    "sql.js (SQLite in the browser)",
+    "Zod",
+    "Vitest",
+    "GitHub Pages"
+  ],
+  "live_url": "https://ahmed-hussien-samples.github.io/nabd-clinic-sample/",
+  "cover": "media/cover.jpg",
+  "date": "2026-12",
+  "description_en": "A clinic management application: dashboard, appointments, patient records, billing and invoices, services, team and settings, with separate sign-ins for admin, doctor and reception. The original Express API was moved in-page, with an in-page router handling the calls and sql.js keeping the data in SQLite inside the browser, saved locally, so there is no server. English and Arabic with right-to-left support and light and dark themes. Patients, appointments and payments are fictional.",
+  "description_ar": "تطبيق إدارة عيادة: لوحة تحكم ومواعيد وملفات مرضى وفواتير وخدمات وفريق وإعدادات، مع تسجيل دخول منفصل للأدمن والدكتور والاستقبال. كود الـ Express API الأصلي اتنقل جوه الصفحة، براوتر داخلي بيعالج الطلبات و sql.js بيحفظ البيانات في SQLite داخل المتصفح وتتخزن محلياً، فمفيش سيرفر. إنجليزي وعربي بدعم الاتجاه من اليمين للشمال ووضع فاتح وغامق. المرضى والمواعيد والمدفوعات خيالية.",
+  "repository": "https://github.com/ahmed-hussien-samples/nabd-clinic-sample"
+}
